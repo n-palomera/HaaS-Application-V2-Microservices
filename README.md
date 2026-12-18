@@ -1,3 +1,6 @@
+# HaaS-Application-V2-Microservices
+Microservices rebuild of a hardware-as-a-service platform, with live government vendor data and a vendor-recommendation dashboard for out-of-stock hardware. To see full build walkthrough, go here: https://youtu.be/1f4P-7w3r8A
+
 # Hardware rental project
 
 React frontend with Flask adapters for the Users/MFA gRPC service,
